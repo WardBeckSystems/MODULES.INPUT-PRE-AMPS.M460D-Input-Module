@@ -17,5 +17,5 @@ Pulled from a working mixer. I was told some of the switches relating to routing
 
 Since I was not able to test these channels before the console was disassembled they can only be described as from a working board with the aforementioned worn routing switches and only some channels had been re-capped.
 
-![M460D - Input Module - 71820773 - 01.jpg](<M460D - Input Module - 71820773 - 01.jpg>)
-![M460D - Input Module - 71820773 - 02.jpg](<M460D - Input Module - 71820773 - 02.jpg>)
+![M460D - Input Module - 71820773 - 01.jpg](<71820773 - 01.jpg>)
+![M460D - Input Module - 71820773 - 02.jpg](<71820773 - 02.jpg>)

@@ -30,10 +30,10 @@ Contact me to get international shipping rates.
 
 PLEASE BE AWARE, WHEN YOU PURCHASE INTERNATIONALLY, YOU WILL BE RESPONSIBLE FOR DUTIES AND TAXES AND ANY OTHER FEES LEVIED BY YOUR COUNTRY! WE DO NOT INCLUDE THESE IN THE FINAL SHIPPING PRICE! MAKE SURE YOU ARE PREPARED BEFORE PURCHASE! THANK YOU!
 
-![M460+M460D - Input Module - 25553226 - 01.jpg](<M460+M460D - Input Module - 25553226 - 01.jpg>)
-![M460+M460D - Input Module - 25553226 - 02.jpg](<M460+M460D - Input Module - 25553226 - 02.jpg>)
-![M460+M460D - Input Module - 25553226 - 03.jpg](<M460+M460D - Input Module - 25553226 - 03.jpg>)
-![M460+M460D - Input Module - 25553226 - 04.jpg](<M460+M460D - Input Module - 25553226 - 04.jpg>)
-![M460+M460D - Input Module - 25553226 - 05.jpg](<M460+M460D - Input Module - 25553226 - 05.jpg>)
-![M460+M460D - Input Module - 25553226 - 06.jpg](<M460+M460D - Input Module - 25553226 - 06.jpg>)
-![M460+M460D - Input Module - 25553226 - 07.jpg](<M460+M460D - Input Module - 25553226 - 07.jpg>)
+![M460+M460D - Input Module - 25553226 - 01.jpg](<25553226 - 01.jpg>)
+![M460+M460D - Input Module - 25553226 - 02.jpg](<25553226 - 02.jpg>)
+![M460+M460D - Input Module - 25553226 - 03.jpg](<25553226 - 03.jpg>)
+![M460+M460D - Input Module - 25553226 - 04.jpg](<25553226 - 04.jpg>)
+![M460+M460D - Input Module - 25553226 - 05.jpg](<25553226 - 05.jpg>)
+![M460+M460D - Input Module - 25553226 - 06.jpg](<25553226 - 06.jpg>)
+![M460+M460D - Input Module - 25553226 - 07.jpg](<25553226 - 07.jpg>)

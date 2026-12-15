@@ -17,9 +17,9 @@ The price listed is per channel strip.
 
  The embedded Bill Callahan song was mixed through this big, fat sounding console. I adored working with this board- The preamps are lovely and robust sounding, and the EQ is really fun to use. Buy one preamp or 12, and experience these gems for yourself.
 
-![M460D - Input Module - 81567130 - 01.jpg](<M460D - Input Module - 81567130 - 01.jpg>)
-![M460D - Input Module - 81567130 - 02.jpg](<M460D - Input Module - 81567130 - 02.jpg>)
-![M460D - Input Module - 81567130 - 03.jpg](<M460D - Input Module - 81567130 - 03.jpg>)
-![M460D - Input Module - 81567130 - 04.jpg](<M460D - Input Module - 81567130 - 04.jpg>)
-![M460D - Input Module - 81567130 - 05.jpg](<M460D - Input Module - 81567130 - 05.jpg>)
-![M460D - Input Module - 81567130 - 06.jpg](<M460D - Input Module - 81567130 - 06.jpg>)
+![M460D - Input Module - 81567130 - 01.jpg](<81567130 - 01.jpg>)
+![M460D - Input Module - 81567130 - 02.jpg](<81567130 - 02.jpg>)
+![M460D - Input Module - 81567130 - 03.jpg](<81567130 - 03.jpg>)
+![M460D - Input Module - 81567130 - 04.jpg](<81567130 - 04.jpg>)
+![M460D - Input Module - 81567130 - 05.jpg](<81567130 - 05.jpg>)
+![M460D - Input Module - 81567130 - 06.jpg](<81567130 - 06.jpg>)
