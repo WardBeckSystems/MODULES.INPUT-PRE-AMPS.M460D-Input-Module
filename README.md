@@ -14,6 +14,8 @@ Ward-Beck Systems M460D, 1974|7. Wiki page: [M460D on WBSps.ca](https://wardbeck
 
 **For sale:** [3 listings](LISTINGS/README.md) seen on eBay, Reverb and Facebook Marketplace: pictures at full size, price, place and date.
 
+**Rumblings from the factory:** [12 answers](RUMBLINGS.md) from the Beck family: how it was made, bought and looked after.
+
 <!-- /module data -->
 
 ## Schematics
